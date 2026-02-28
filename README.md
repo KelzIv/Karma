@@ -14,7 +14,7 @@ A top-down 2D narrative game built in Godot. Explore environments, talk to chara
 
 ## Getting Started
 
-Clone the repository from GitLab
-Open the project in Godot
-Ensure the Dialogic plugin is installed and enabled
-Run the main scene to start the game
+1. Clone the repository from GitLab
+2. Open the project in Godot
+3. Ensure the Dialogic plugin is installed and enabled
+4. Run the main scene to start the game
