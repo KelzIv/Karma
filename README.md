@@ -15,9 +15,13 @@ A top-down 2D narrative game built in Godot. Explore environments, talk to chara
 ## Getting Started
 
 1. Clone the repository from GitLab
+```bash
+git clone https://code.cs.umanitoba.ca/comp2060-w26/karma.git
+```
 2. Open the project in Godot
-3. Ensure the Dialogic plugin is installed and enabled
-4. Run the main scene to start the game
+3. Navigate to `Project Settings` and click the `Plugins` tab
+4. Make sure the Dialogic plugin is enabled
+5. Run the main scene to start the game
 
 ## Coding Standards
 
