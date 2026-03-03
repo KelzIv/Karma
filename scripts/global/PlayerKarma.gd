@@ -1,6 +1,6 @@
 extends Node
+# Autoload script: This script must be enabled in Project / Project Settings / Autoload
 # https://www.youtube.com/watch?v=09-aceKznw8
-# Autoload script: This script must be enabled in Project/Project Settings/Autoload
 
 # Not necessarily needed but our code will look more readable when checking for karma state
 enum State {
@@ -8,7 +8,9 @@ enum State {
 	NEUTRAL = 0,
 	BAD = -1
 }
+const MAX_KARMA = 10 # For now
 
+## TODO: Talk about the range for these states 
 ## if karma > 0: GOOD
 ## if karma = 0: NEUTRAL
 ## if karma < 0: BAD
@@ -29,24 +31,23 @@ func _ready():
 ## Increment player's karma by specified amount
 func add(amount: int):
 	assert(amount >= 0, "Only positive values allowed")
-	_karma += amount
+	_karma = clamp(_karma + amount, -MAX_KARMA, MAX_KARMA)
 	check_state()
 	karma_debug()
 	
 ## Decrement player's karma by specified amount
 func subtract(amount: int):
 	assert(amount >= 0, "Only positive values allowed")
-	_karma -= amount
+	_karma = clamp(_karma - amount, -MAX_KARMA, MAX_KARMA)
 	check_state()
 	karma_debug()
-
-#func subtract():
 
 ## Identify if the player is good, bad or neutral karma
 ## Returns 1 if good
 ## Returns 0 if neutral
 ## Returns -1 if bad 
 func check_state() -> State:
+	# TODO: The range is unbalanced, neutral karma can only be triggered when karma = 0
 	if _karma < 0:
 		_karma_state = State.BAD
 		_karma_state_string = "BAD"

@@ -5,13 +5,13 @@ extends Node
 func _process(delta):
 	## Press UP ARROW to increment karma
 	if Input.is_action_just_pressed("ui_up"):
-		PlayerKarma.add(10)
+		PlayerKarma.add(1)
 		print("Karma added")
 		PlayerKarma.karma_debug()
 	
 	## Press DOWN ARROW to decrement karma
 	if Input.is_action_just_pressed("ui_down"):
-		PlayerKarma.subtract(10)
+		PlayerKarma.subtract(1)
 		print("Karma reduced")
 		PlayerKarma.karma_debug()
 	
