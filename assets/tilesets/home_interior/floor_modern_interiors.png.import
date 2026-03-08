@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ssyc50srjyhh"
-path="res://.godot/imported/objects_modern_interiors.png-f2c5fdf083107e111bdccba038d6b887.ctex"
+uid="uid://cewr46cco1lau"
+path="res://.godot/imported/floor_modern_interiors.png-e90237b7af1e425cf25ac8b1fbf234a8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tilesets/objects_modern_interiors.png"
-dest_files=["res://.godot/imported/objects_modern_interiors.png-f2c5fdf083107e111bdccba038d6b887.ctex"]
+source_file="res://assets/tilesets/home_interior/floor_modern_interiors.png"
+dest_files=["res://.godot/imported/floor_modern_interiors.png-e90237b7af1e425cf25ac8b1fbf234a8.ctex"]
 
 [params]
 

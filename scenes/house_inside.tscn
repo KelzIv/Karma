@@ -1,9 +1,9 @@
 [gd_scene load_steps=30 format=3 uid="uid://bpt8416pvsk0j"]
 
-[ext_resource type="Texture2D" uid="uid://cewr46cco1lau" path="res://assets/tilesets/floor_modern_interiors.png" id="1_uluo7"]
-[ext_resource type="Texture2D" uid="uid://ssyc50srjyhh" path="res://assets/tilesets/objects_modern_interiors.png" id="2_cpi6u"]
-[ext_resource type="Texture2D" uid="uid://drpsf6b6cpuas" path="res://assets/tilesets/TopDownHouse_FurnitureState1.png" id="4_f132v"]
-[ext_resource type="Texture2D" uid="uid://dackxlmgogign" path="res://assets/tilesets/interiors_demo.png" id="5_o7wlj"]
+[ext_resource type="Texture2D" uid="uid://cewr46cco1lau" path="res://assets/tilesets/home_interior/floor_modern_interiors.png" id="1_uluo7"]
+[ext_resource type="Texture2D" uid="uid://ssyc50srjyhh" path="res://assets/tilesets/home_interior/objects_modern_interiors.png" id="2_cpi6u"]
+[ext_resource type="Texture2D" uid="uid://drpsf6b6cpuas" path="res://assets/tilesets/home_interior/TopDownHouse_FurnitureState1.png" id="4_f132v"]
+[ext_resource type="Texture2D" uid="uid://dackxlmgogign" path="res://assets/tilesets/home_interior/interiors_demo.png" id="5_o7wlj"]
 [ext_resource type="Texture2D" uid="uid://c4w18h1xsdvkx" path="res://assets/light/2d_lights_and_shadows_neutral_point_light.webp" id="6_308kg"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_nd0vj"]
@@ -1909,7 +1909,7 @@ shadow_enabled = true
 texture = ExtResource("6_308kg")
 
 [node name="Flashlight" type="PointLight2D" parent="."]
-position = Vector2(387, 384)
+position = Vector2(626, 541)
 scale = Vector2(0.505859, 0.49237)
 color = Color(1, 0.968627, 0.929412, 1)
 shadow_enabled = true
