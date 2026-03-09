@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://ciq2lykgg7ut7"]
+
+[ext_resource type="Script" path="res://scenes/test.gd" id="1_41e02"]
+[ext_resource type="Texture2D" uid="uid://vpf015fktmmo" path="res://assets/misc/21_Beach_16x16_Stage_Structure_Middle_Modular_1.png" id="2_awxam"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l3qgu"]
+size = Vector2(20, 8)
+
+[node name="PropCharacter" type="CharacterBody2D"]
+y_sort_enabled = true
+script = ExtResource("1_41e02")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 1
+y_sort_enabled = true
+texture = ExtResource("2_awxam")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 5)
+shape = SubResource("RectangleShape2D_l3qgu")
