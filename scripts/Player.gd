@@ -26,18 +26,20 @@ func _physics_process(_delta: float) -> void:
 
 	velocity = direction * speed
 	move_and_slide()
-
-
 	update_animation(direction)
 
 func update_animation(direction: Vector2) -> void:
 	var anim_name := ""
+	
+	if (sprite):	
+		if direction == Vector2.ZERO:
+			anim_name = "idle_" + last_direction
+		else:
+			anim_name = "walk_" + last_direction
 
-	if direction == Vector2.ZERO:
-		anim_name = "idle_" + last_direction
+		## prevents restarting the same anim every frame
+		if sprite.animation != anim_name:
+			sprite.play(anim_name)
 	else:
-		anim_name = "walk_" + last_direction
-
-	# prevents restarting the same anim every frame
-	if sprite.animation != anim_name:
-		sprite.play(anim_name)
+		pass
+		#print("Need animated sprite for this character. Sorry for spam")
