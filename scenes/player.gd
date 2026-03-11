@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var speed: float = 70
-#@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @export var tilemap_path: NodePath
 
 @onready var tilemap: TileMap = get_node(tilemap_path)
@@ -28,16 +28,16 @@ func _physics_process(_delta: float) -> void:
 	move_and_slide()
 
 
-	#update_animation(direction)
+	update_animation(direction)
 
-#func update_animation(direction: Vector2) -> void:
-	#var anim_name := ""
-#
-	#if direction == Vector2.ZERO:
-		#anim_name = "idle_" + last_direction
-	#else:
-		#anim_name = "walk_" + last_direction
-#
-	## prevents restarting the same anim every frame
-	#if sprite.animation != anim_name:
-		#sprite.play(anim_name)
+func update_animation(direction: Vector2) -> void:
+	var anim_name := ""
+
+	if direction == Vector2.ZERO:
+		anim_name = "idle_" + last_direction
+	else:
+		anim_name = "walk_" + last_direction
+
+	# prevents restarting the same anim every frame
+	if sprite.animation != anim_name:
+		sprite.play(anim_name)
