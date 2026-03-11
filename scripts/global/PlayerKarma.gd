@@ -9,6 +9,9 @@ enum State {
 	BAD = -1
 }
 const MAX_KARMA = 10 # For now
+# This means the neutral range is from is +-2 
+# example: if Karma is 0, it is neutral since it is karma<2 and karma>-2  
+const NEUTRAL_RANGE = 2
 
 ## TODO: Talk about the range for these states 
 ## if karma > 0: GOOD
@@ -48,18 +51,19 @@ func subtract(amount: int):
 ## Returns -1 if bad 
 func check_state() -> State:
 	# TODO: The range is unbalanced, neutral karma can only be triggered when karma = 0
-	if _karma < 0:
+	if _karma < -NEUTRAL_RANGE:
 		_karma_state = State.BAD
 		_karma_state_string = "BAD"
-	elif _karma > 0:
+	elif _karma > NEUTRAL_RANGE:
 		_karma_state = State.GOOD
 		_karma_state_string = "GOOD"
-	else: # karma == 0
+	else: # karma == is within the neutral range
 		_karma_state = State.NEUTRAL
 		_karma_state_string = "NEUTRAL"
 	return _karma_state
 
 ## Print the player's current karma level and state to the console
 func karma_debug():
+
 	print("Karma: " + str(_karma))
 	print("State: " + str(_karma_state) + " " + _karma_state_string)
