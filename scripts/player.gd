@@ -2,9 +2,6 @@ extends CharacterBody2D
 
 @export var speed: float = 150.0
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
-@export var tilemap_path: NodePath
-
-@onready var tilemap: TileMap = get_node(tilemap_path)
 
 var last_direction := "down"
 
