@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://llyadv2eniqc"]
 
 [ext_resource type="Script" path="res://scripts/global/TestKarma.gd" id="1_e1ddq"]
-[ext_resource type="Script" path="res://scripts/Player.gd" id="1_fpxmj"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_fpxmj"]
 
 [node name="Main" type="Node2D"]
 
