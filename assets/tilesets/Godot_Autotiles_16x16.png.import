@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7ysftj82nu44"
-path="res://.godot/imported/1_Terrains_and_Fences_16x16.png-36ba82e481ce39bb0260b727e820261b.ctex"
+uid="uid://cy0a0ur1ts2qb"
+path="res://.godot/imported/Godot_Autotiles_16x16.png-ef56dfd9745127a789966e563192d207.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/1_Terrains_and_Fences_16x16.png"
-dest_files=["res://.godot/imported/1_Terrains_and_Fences_16x16.png-36ba82e481ce39bb0260b727e820261b.ctex"]
+source_file="res://assets/tilesets/Godot_Autotiles_16x16.png"
+dest_files=["res://.godot/imported/Godot_Autotiles_16x16.png-ef56dfd9745127a789966e563192d207.ctex"]
 
 [params]
 

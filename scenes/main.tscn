@@ -1,8 +1,20 @@
-[gd_scene load_steps=2 format=3 uid="uid://llyadv2eniqc"]
+[gd_scene load_steps=3 format=3 uid="uid://llyadv2eniqc"]
 
 [ext_resource type="Script" path="res://scripts/global/TestKarma.gd" id="1_e1ddq"]
+[ext_resource type="PackedScene" uid="uid://b7icxqb05x6cg" path="res://scenes/ui/pause_menu.tscn" id="2_n0mju"]
 
 [node name="Main" type="Node2D"]
 
 [node name="TestKarma" type="Node" parent="."]
 script = ExtResource("1_e1ddq")
+
+[node name="Label" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Main scene working"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="PauseMenu" parent="CanvasLayer" instance=ExtResource("2_n0mju")]
+metadata/_edit_use_anchors_ = true

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b4ge4alj3lmfg"
-path="res://.godot/imported/Modern_Exteriors_Complete_Tileset.png-1e91a40a64fd8f7b39f54f0d4d44232d.ctex"
+uid="uid://box8wp4tjtnbg"
+path="res://.godot/imported/13_School_16x16.png-37ff6e9c2b0b16b43f1a714f27e41274.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Modern_Exteriors_Complete_Tileset.png"
-dest_files=["res://.godot/imported/Modern_Exteriors_Complete_Tileset.png-1e91a40a64fd8f7b39f54f0d4d44232d.ctex"]
+source_file="res://assets/tilesets/13_School_16x16.png"
+dest_files=["res://.godot/imported/13_School_16x16.png-37ff6e9c2b0b16b43f1a714f27e41274.ctex"]
 
 [params]
 
