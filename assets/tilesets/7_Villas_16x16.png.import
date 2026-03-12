@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://batbaidlxm067"
-path="res://.godot/imported/21_Beach_16x16.png-b7053773de257b1d2526957dcd79ff62.ctex"
+uid="uid://ixb6qlaibq7c"
+path="res://.godot/imported/7_Villas_16x16.png-f938da28c6353514b4b1c7d04e446f5c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/21_Beach_16x16.png"
-dest_files=["res://.godot/imported/21_Beach_16x16.png-b7053773de257b1d2526957dcd79ff62.ctex"]
+source_file="res://assets/tilesets/7_Villas_16x16.png"
+dest_files=["res://.godot/imported/7_Villas_16x16.png-f938da28c6353514b4b1c7d04e446f5c.ctex"]
 
 [params]
 

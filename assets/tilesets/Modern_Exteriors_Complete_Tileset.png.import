@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://biqaprgm4ca2l"
-path="res://.godot/imported/3_City_Props_16x16.png-dc57956ddb72a40423c9fd284966c0fc.ctex"
+uid="uid://b4ge4alj3lmfg"
+path="res://.godot/imported/Modern_Exteriors_Complete_Tileset.png-77a564b916d4219d0161f8bdea6b2ec5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/3_City_Props_16x16.png"
-dest_files=["res://.godot/imported/3_City_Props_16x16.png-dc57956ddb72a40423c9fd284966c0fc.ctex"]
+source_file="res://assets/tilesets/Modern_Exteriors_Complete_Tileset.png"
+dest_files=["res://.godot/imported/Modern_Exteriors_Complete_Tileset.png-77a564b916d4219d0161f8bdea6b2ec5.ctex"]
 
 [params]
 

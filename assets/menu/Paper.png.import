@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://m8rf3yafdt0o"
-path="res://.godot/imported/11_Camping_16x16.png-191aee8a4fd1e6a33b814749fb39658d.ctex"
+uid="uid://0016sgqgv2le"
+path="res://.godot/imported/Paper.png-efd2628226cdce372de76df34af49221.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/11_Camping_16x16.png"
-dest_files=["res://.godot/imported/11_Camping_16x16.png-191aee8a4fd1e6a33b814749fb39658d.ctex"]
+source_file="res://assets/menu/Paper.png"
+dest_files=["res://.godot/imported/Paper.png-efd2628226cdce372de76df34af49221.ctex"]
 
 [params]
 
