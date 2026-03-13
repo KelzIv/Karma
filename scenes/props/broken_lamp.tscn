@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://bqa646eyy8h8j"]
+
+[ext_resource type="Texture2D" uid="uid://by0r5xamg8275" path="res://assets/sprites/ME_Singles_City_Props_16x16_Street_Lamp_5.png" id="1_2yltq"]
+[ext_resource type="Script" path="res://scenes/props/broken_lamp.gd" id="2_ev8dh"]
+[ext_resource type="Texture2D" uid="uid://c4w18h1xsdvkx" path="res://assets/light/2d_lights_and_shadows_neutral_point_light.webp" id="3_urjq3"]
+
+[node name="BrokenLamp" type="Sprite2D"]
+z_index = 1
+y_sort_enabled = true
+texture_filter = 1
+texture = ExtResource("1_2yltq")
+offset = Vector2(0, -23.1)
+script = ExtResource("2_ev8dh")
+
+[node name="Light" type="PointLight2D" parent="."]
+position = Vector2(0, 3)
+scale = Vector2(0.632813, 0.394578)
+color = Color(0, 0, 1, 1)
+shadow_enabled = true
+texture = ExtResource("3_urjq3")
+
+[node name="Glare" type="PointLight2D" parent="."]
+position = Vector2(9.62965e-35, -38)
+scale = Vector2(0.109375, 0.109375)
+color = Color(0, 0, 1, 1)
+texture = ExtResource("3_urjq3")
