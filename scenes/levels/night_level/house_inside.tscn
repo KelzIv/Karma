@@ -5503,7 +5503,7 @@ polygon = PackedVector2Array(466, 598, 467, 598, 467, 596, 477, 596, 477, 607, 4
 [node name="MysteriousOrb" type="Sprite2D" parent="."]
 modulate = Color(1, 0.529412, 1, 1)
 z_index = 1
-position = Vector2(445, 416)
+position = Vector2(519, 367)
 scale = Vector2(0.844751, 0.822225)
 texture = SubResource("GradientTexture2D_enfx2")
 metadata/_edit_group_ = true
@@ -5594,7 +5594,7 @@ layer_4/z_index = 1
 layer_4/tile_data = PackedInt32Array(2031635, 983041, 53, 2097171, 983041, 54, 1835054, 327684, 2, 1900590, 327684, 3, 1835055, 393220, 2, 1900591, 393220, 3, 2424862, 4, 10, 2490398, 4, 11, 2228268, 1, 53, 2293804, 1, 54, 1114155, 393217, 57, 1179691, 393217, 58, 1179695, 4, 10, 1245231, 4, 11, 1638441, 65540, 3, 1638442, 65540, 3, 1638443, 131076, 3, 1572904, 4, 2, 1638440, 4, 3, 1572905, 65540, 2, 1572906, 65540, 2, 1572907, 131076, 2, 1179690, 983045, 6, 2424861, 458757, 10)
 
 [node name="Iso" parent="Node2D" instance=ExtResource("6_gle3m")]
-position = Vector2(389, 575)
+position = Vector2(470, 573)
 metadata/_edit_group_ = true
 
 [node name="Camera2D" type="Camera2D" parent="Node2D/Iso"]
