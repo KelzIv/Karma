@@ -1,0 +1,121 @@
+[gd_scene load_steps=10 format=3 uid="uid://bet3vivpw1pln"]
+
+[ext_resource type="Script" path="res://scenes/ui/main_menu.gd" id="1_kdcte"]
+[ext_resource type="Texture2D" uid="uid://c71upn1vakjxs" path="res://assets/menu/background.png" id="2_1yxkj"]
+[ext_resource type="Texture2D" uid="uid://ddkffohksupow" path="res://assets/menu/icon.png" id="3_muwh6"]
+[ext_resource type="Texture2D" uid="uid://0016sgqgv2le" path="res://assets/menu/Paper.png" id="4_ot1o8"]
+[ext_resource type="FontFile" uid="uid://ylmnmv4iklxq" path="res://assets/kenney_kenney-fonts/Fonts/Kenney Blocks.ttf" id="5_gdttt"]
+[ext_resource type="FontFile" uid="uid://bm430hpjcj6d6" path="res://assets/kenney_kenney-fonts/Fonts/Kenney Future Narrow.ttf" id="6_mlwl6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v6sqp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hc7tu"]
+content_margin_top = 50.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_ph68p"]
+font = ExtResource("6_mlwl6")
+font_size = 35
+font_color = Color(0.580392, 0.74902, 0.745098, 1)
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kdcte")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_1yxkj")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 224.0
+offset_right = 1313.0
+offset_bottom = 599.0
+scale = Vector2(0.764436, 0.336393)
+texture = ExtResource("3_muwh6")
+
+[node name="MainMenuPanel" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.195
+anchor_top = 0.417
+anchor_right = 0.195
+anchor_bottom = 0.417
+offset_left = 188.9
+offset_top = -78.865
+offset_right = 688.9
+offset_bottom = 521.135
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.75, 0.75)
+
+[node name="MenuPanel" type="TextureRect" parent="MainMenuPanel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -300.0
+offset_right = 250.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_ot1o8")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainMenuPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -158.0
+offset_right = 220.0
+offset_bottom = 205.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Start" type="Button" parent="MainMenuPanel/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.74902, 0.745098, 1)
+theme_override_fonts/font = ExtResource("5_gdttt")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxEmpty_v6sqp")
+text = "Start"
+
+[node name="Quit" type="Button" parent="MainMenuPanel/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.580392, 0.74902, 0.745098, 1)
+theme_override_fonts/font = ExtResource("5_gdttt")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxEmpty_v6sqp")
+text = "Quit"
+
+[node name="Seperator" type="Label" parent="MainMenuPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Controls" type="Label" parent="MainMenuPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hc7tu")
+text = "Controls
+WASD - Movement
+E - interact 
+ESC - pause"
+label_settings = SubResource("LabelSettings_ph68p")
+horizontal_alignment = 1

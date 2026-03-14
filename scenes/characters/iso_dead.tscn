@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3 uid="uid://bd2fmgdowfq8r"]
+
+[ext_resource type="Script" path="res://scenes/characters/player2.gd" id="1_jujdv"]
+[ext_resource type="Texture2D" uid="uid://6651is2uqojm" path="res://assets/sprites/iso_placeholder.png" id="1_nxctv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2uj6m"]
+atlas = ExtResource("1_nxctv")
+region = Rect2(48, 6, 16, 30)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bu4uo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2uj6m")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4abai"]
+radius = 5.0
+
+[node name="Iso" type="CharacterBody2D"]
+y_sort_enabled = true
+script = ExtResource("1_jujdv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 1
+y_sort_enabled = true
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_bu4uo")
+offset = Vector2(0, -4.705)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 2)
+shape = SubResource("CircleShape2D_4abai")
