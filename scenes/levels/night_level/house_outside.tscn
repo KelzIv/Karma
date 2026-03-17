@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://br1eiksul2ek1"]
+[gd_scene load_steps=23 format=3 uid="uid://br1eiksul2ek1"]
 
 [ext_resource type="Script" path="res://scenes/levels/night_level/LightController.gd" id="1_pdv21"]
 [ext_resource type="Texture2D" uid="uid://c7ysftj82nu44" path="res://assets/tilesets/1_Terrains_and_Fences_16x16.png" id="1_q5qa8"]
@@ -9,7 +9,9 @@
 [ext_resource type="Texture2D" uid="uid://c4w18h1xsdvkx" path="res://assets/light/2d_lights_and_shadows_neutral_point_light.webp" id="5_eunuk"]
 [ext_resource type="PackedScene" uid="uid://530aiy7mhonc" path="res://scenes/props/lamp.tscn" id="5_r57yq"]
 [ext_resource type="PackedScene" uid="uid://bd2fmgdowfq8r" path="res://scenes/characters/iso_dead.tscn" id="7_vj3bm"]
+[ext_resource type="Script" path="res://scripts/light_flicker_effect.gd" id="8_sb74p"]
 [ext_resource type="PackedScene" uid="uid://bqa646eyy8h8j" path="res://scenes/props/broken_lamp.tscn" id="10_61yvu"]
+[ext_resource type="AudioStream" uid="uid://cjxp1h1r1l400" path="res://sound/freesound_community-ambience-night-field-cricket-01-7015.mp3" id="11_ulrqd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_04bf2"]
 texture = ExtResource("1_q5qa8")
@@ -1261,20 +1263,32 @@ position = Vector2(446, 655)
 [node name="Lamp6" parent="YsortNode/StreetLights" instance=ExtResource("5_r57yq")]
 position = Vector2(1063, 525)
 
+[node name="Lamp5" parent="YsortNode/StreetLights" instance=ExtResource("5_r57yq")]
+position = Vector2(1176, 357)
+
+[node name="Light" parent="YsortNode/StreetLights/Lamp5" index="0"]
+script = ExtResource("8_sb74p")
+min_energy = 0.935
+max_energy = 1.26
+flicker_delay = 0.155
+flicker_chance = 0.86
+
+[node name="Glare" parent="YsortNode/StreetLights/Lamp5" index="1"]
+script = ExtResource("8_sb74p")
+min_energy = 0.905
+max_energy = 1.035
+
 [node name="BrokenLamp3" parent="YsortNode/StreetLights" instance=ExtResource("10_61yvu")]
 position = Vector2(1077, 135)
 
 [node name="BrokenLamp" parent="YsortNode/StreetLights" instance=ExtResource("10_61yvu")]
-position = Vector2(595, 208)
+position = Vector2(604, 208)
 
 [node name="BrokenLamp2" parent="YsortNode/StreetLights" instance=ExtResource("10_61yvu")]
 position = Vector2(604, 95)
 
-[node name="Lamp5" parent="YsortNode/StreetLights" instance=ExtResource("5_r57yq")]
-position = Vector2(1176, 357)
-
 [node name="Iso" parent="YsortNode" instance=ExtResource("7_vj3bm")]
-position = Vector2(315, 636)
+position = Vector2(1079, 338)
 
 [node name="Camera2D" type="Camera2D" parent="YsortNode/Iso"]
 zoom = Vector2(3.035, 3.035)
@@ -1294,7 +1308,7 @@ energy = 0.15
 shadow_enabled = true
 texture = ExtResource("5_eunuk")
 
-[node name="LightGlare" type="PointLight2D" parent="LightController/HouseLights"]
+[node name="EntranceLight" type="PointLight2D" parent="LightController/HouseLights"]
 position = Vector2(803, 493)
 scale = Vector2(0.507813, 0.378125)
 color = Color(1, 1, 0, 1)
@@ -1377,3 +1391,10 @@ position = Vector2(334, 189)
 scale = Vector2(1.17334, 1.02832)
 color = Color(0.878431, 0.168627, 0.298039, 1)
 texture = ExtResource("5_eunuk")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11_ulrqd")
+volume_db = -5.124
+autoplay = true
+
+[editable path="YsortNode/StreetLights/Lamp5"]
