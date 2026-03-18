@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://br1eiksul2ek1"]
+[gd_scene load_steps=24 format=3 uid="uid://br1eiksul2ek1"]
 
 [ext_resource type="Script" path="res://scenes/levels/night_level/LightController.gd" id="1_pdv21"]
 [ext_resource type="Texture2D" uid="uid://c7ysftj82nu44" path="res://assets/tilesets/1_Terrains_and_Fences_16x16.png" id="1_q5qa8"]
@@ -12,6 +12,7 @@
 [ext_resource type="Script" path="res://scripts/light_flicker_effect.gd" id="8_sb74p"]
 [ext_resource type="PackedScene" uid="uid://bqa646eyy8h8j" path="res://scenes/props/broken_lamp.tscn" id="10_61yvu"]
 [ext_resource type="AudioStream" uid="uid://cjxp1h1r1l400" path="res://sound/freesound_community-ambience-night-field-cricket-01-7015.mp3" id="11_ulrqd"]
+[ext_resource type="Script" path="res://scripts/light_pulse_effect.gd" id="12_rnxeo"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_04bf2"]
 texture = ExtResource("1_q5qa8")
@@ -1288,7 +1289,7 @@ position = Vector2(604, 208)
 position = Vector2(604, 95)
 
 [node name="Iso" parent="YsortNode" instance=ExtResource("7_vj3bm")]
-position = Vector2(1079, 338)
+position = Vector2(522, 616)
 
 [node name="Camera2D" type="Camera2D" parent="YsortNode/Iso"]
 zoom = Vector2(3.035, 3.035)
@@ -1298,15 +1299,6 @@ script = ExtResource("1_pdv21")
 
 [node name="HouseLights" type="Node2D" parent="LightController"]
 position = Vector2(-136, 32)
-metadata/_edit_group_ = true
-
-[node name="LightGlare4" type="PointLight2D" parent="LightController/HouseLights"]
-position = Vector2(784, 425)
-scale = Vector2(0.273682, 0.253031)
-color = Color(1, 1, 0, 1)
-energy = 0.15
-shadow_enabled = true
-texture = ExtResource("5_eunuk")
 
 [node name="EntranceLight" type="PointLight2D" parent="LightController/HouseLights"]
 position = Vector2(803, 493)
@@ -1315,13 +1307,21 @@ color = Color(1, 1, 0, 1)
 energy = 0.35
 shadow_enabled = true
 texture = ExtResource("5_eunuk")
+script = ExtResource("12_rnxeo")
+min_energy = 0.2
+max_energy = 0.35
 
-[node name="PointLight2D" type="PointLight2D" parent="LightController/HouseLights"]
+[node name="EntranceGlare" type="PointLight2D" parent="LightController/HouseLights"]
 position = Vector2(800, 475)
 scale = Vector2(0.124998, 0.1875)
 color = Color(0.996078, 0.964706, 0, 1)
 energy = 0.8
+range_z_min = 0
+range_z_max = 0
 texture = SubResource("GradientTexture2D_nj1h6")
+script = ExtResource("12_rnxeo")
+min_energy = 0.65
+max_energy = 0.8
 
 [node name="PointLight2D2" type="PointLight2D" parent="LightController/HouseLights"]
 position = Vector2(800, 454.5)
@@ -1330,42 +1330,59 @@ color = Color(0.996078, 0.964706, 0, 1)
 energy = 0.8
 texture = SubResource("GradientTexture2D_nj1h6")
 
-[node name="PointLight2D3" type="PointLight2D" parent="LightController/HouseLights"]
+[node name="WindowGlare" type="PointLight2D" parent="LightController/HouseLights"]
 position = Vector2(832, 473.5)
 scale = Vector2(0.156248, 0.140625)
 color = Color(0.996078, 0.964706, 0, 1)
 energy = 0.8
 texture = SubResource("GradientTexture2D_nj1h6")
 
-[node name="PointLight2D4" type="PointLight2D" parent="LightController/HouseLights"]
+[node name="WindowGlare2" type="PointLight2D" parent="LightController/HouseLights"]
 position = Vector2(847, 473.5)
 scale = Vector2(0.156248, 0.140625)
 color = Color(0.996078, 0.964706, 0, 1)
 energy = 0.8
 texture = SubResource("GradientTexture2D_nj1h6")
 
-[node name="PointLight2D5" type="PointLight2D" parent="LightController/HouseLights"]
+[node name="WindowGlare3" type="PointLight2D" parent="LightController/HouseLights"]
 position = Vector2(784, 424.375)
 scale = Vector2(0.15625, 0.167969)
 color = Color(0.996078, 0.964706, 0, 1)
 energy = 0.8
 texture = SubResource("GradientTexture2D_nj1h6")
 
-[node name="PointLight2D6" type="PointLight2D" parent="LightController/HouseLights"]
+[node name="WindowLight3" type="PointLight2D" parent="LightController/HouseLights"]
+position = Vector2(785, 425)
+scale = Vector2(0.304687, 0.225607)
+color = Color(1, 1, 0, 1)
+energy = 0.3
+shadow_enabled = true
+shadow_filter = 1
+texture = ExtResource("5_eunuk")
+
+[node name="WindowGlare4" type="PointLight2D" parent="LightController/HouseLights"]
 position = Vector2(864, 423.5)
 scale = Vector2(0.187501, 0.296875)
 color = Color(0.996078, 0.964706, 0, 1)
 energy = 0.8
 texture = SubResource("GradientTexture2D_nj1h6")
 
-[node name="LightGlare2" type="PointLight2D" parent="LightController/HouseLights"]
+[node name="WindowLight4" type="PointLight2D" parent="LightController/HouseLights"]
 position = Vector2(864, 420)
 scale = Vector2(0.234375, 0.3125)
 color = Color(1, 1, 0, 1)
-energy = 0.15
+energy = 0.3
 shadow_enabled = true
+shadow_filter = 1
 texture = ExtResource("5_eunuk")
 offset = Vector2(0, 42.015)
+
+[node name="WindowLightBottom" type="PointLight2D" parent="LightController/HouseLights"]
+position = Vector2(838, 478)
+scale = Vector2(0.254089, 0.191712)
+color = Color(1, 1, 0, 1)
+energy = 0.15
+texture = ExtResource("5_eunuk")
 
 [node name="Occluders" type="Node2D" parent="LightController/HouseLights"]
 
@@ -1375,13 +1392,6 @@ occluder = SubResource("OccluderPolygon2D_hhjgt")
 [node name="LightOccluder2D2" type="LightOccluder2D" parent="LightController/HouseLights/Occluders"]
 position = Vector2(3, -38)
 occluder = SubResource("OccluderPolygon2D_55fmd")
-
-[node name="LightGlare3" type="PointLight2D" parent="LightController/HouseLights"]
-position = Vector2(838, 478)
-scale = Vector2(0.254089, 0.191712)
-color = Color(1, 1, 0, 1)
-energy = 0.15
-texture = ExtResource("5_eunuk")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="LightController"]
 color = Color(0.184314, 0.184314, 0.341176, 1)
