@@ -79279,7 +79279,7 @@ layer_4/tile_data = PackedInt32Array(1245191, 1245193, 24, 1310727, 1245193, 25,
 
 [node name="Camera2D" type="Camera2D" parent="."]
 z_index = 5
-position = Vector2(1111, 627)
-zoom = Vector2(4, 4)
+position = Vector2(1065, 601)
+zoom = Vector2(3, 3)
 process_callback = 0
 script = ExtResource("5_x0lme")

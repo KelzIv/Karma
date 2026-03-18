@@ -22,8 +22,12 @@ PlayerKarma="*res://scripts/global/PlayerKarma.gd"
 
 [dialogic]
 
-directories/dch_directory={}
+directories/dch_directory={
+"Iso": "res://addons/Iso.dch"
+}
 directories/dtl_directory={}
+layout/style_list=["res://addons/dialogue style.tres"]
+layout/default_style="res://addons/dialogue style.tres"
 
 [display]
 
