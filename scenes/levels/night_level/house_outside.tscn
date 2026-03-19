@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://br1eiksul2ek1"]
+[gd_scene load_steps=21 format=3 uid="uid://yxstxc0cdadm"]
 
 [ext_resource type="Script" path="res://scenes/levels/night_level/LightController.gd" id="1_pdv21"]
 [ext_resource type="Texture2D" uid="uid://c7ysftj82nu44" path="res://assets/tilesets/1_Terrains_and_Fences_16x16.png" id="1_q5qa8"]
@@ -1274,7 +1274,7 @@ position = Vector2(604, 95)
 position = Vector2(1176, 357)
 
 [node name="Iso" parent="YsortNode" instance=ExtResource("7_vj3bm")]
-position = Vector2(315, 636)
+position = Vector2(141, 628)
 
 [node name="Camera2D" type="Camera2D" parent="YsortNode/Iso"]
 zoom = Vector2(3.035, 3.035)
