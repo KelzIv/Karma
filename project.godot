@@ -22,8 +22,17 @@ PlayerKarma="*res://scripts/global/PlayerKarma.gd"
 
 [dialogic]
 
-directories/dch_directory={}
+directories/dch_directory={
+"Ava": "res://Karma Character-2/Bella Animation Sprites/Ava.dch",
+"Bella": "res://addons/Bella.dch",
+"Graves": "res://Karma Character-2/Bella Animation Sprites/Graves.dch",
+"Iso": "res://addons/Iso.dch",
+"Lucy": "res://Karma Character-2/Bella Animation Sprites/Lucy.dch",
+"Seth": "res://Karma Character-2/Bella Animation Sprites/Seth.dch"
+}
 directories/dtl_directory={}
+layout/style_list=["res://addons/dialogue style.tres"]
+layout/default_style="res://addons/dialogue style.tres"
 
 [display]
 

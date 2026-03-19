@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://uy5ye0gl87uh"
+
+[deps]
+
+files=["res://Karma Character-2/Alien1 Animation Sprites/credits/credits.notes.translation", "res://Karma Character-2/Alien1 Animation Sprites/credits/credits.authors.translation", "res://Karma Character-2/Alien1 Animation Sprites/credits/credits.licenses.translation", "res://Karma Character-2/Alien1 Animation Sprites/credits/credits.urls.translation"]
+
+source_file="res://Karma Character-2/Alien1 Animation Sprites/credits/credits.csv"
+dest_files=["res://Karma Character-2/Alien1 Animation Sprites/credits/credits.notes.translation", "res://Karma Character-2/Alien1 Animation Sprites/credits/credits.authors.translation", "res://Karma Character-2/Alien1 Animation Sprites/credits/credits.licenses.translation", "res://Karma Character-2/Alien1 Animation Sprites/credits/credits.urls.translation"]
+
+[params]
+
+compress=true
+delimiter=0
