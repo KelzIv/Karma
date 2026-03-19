@@ -2,26 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-<<<<<<<< HEAD:assets/tilesets/Modern_Exteriors_Complete_Tileset.png.import
-uid="uid://b4ge4alj3lmfg"
-path="res://.godot/imported/Modern_Exteriors_Complete_Tileset.png-77a564b916d4219d0161f8bdea6b2ec5.ctex"
-========
-uid="uid://p64a5sodv4lp"
+uid="uid://blpke5uqfyv48"
 path="res://.godot/imported/1h_backslash.png-14582a2214be31cf24cd71c20a592c4b.ctex"
->>>>>>>> park-hidenseek:Karma Character-2/Alien1 Animation Sprites/standard/1h_backslash.png.import
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-<<<<<<<< HEAD:assets/tilesets/Modern_Exteriors_Complete_Tileset.png.import
-source_file="res://assets/tilesets/Modern_Exteriors_Complete_Tileset.png"
-dest_files=["res://.godot/imported/Modern_Exteriors_Complete_Tileset.png-77a564b916d4219d0161f8bdea6b2ec5.ctex"]
-========
 source_file="res://Karma Character-2/Alien1 Animation Sprites/standard/1h_backslash.png"
 dest_files=["res://.godot/imported/1h_backslash.png-14582a2214be31cf24cd71c20a592c4b.ctex"]
->>>>>>>> park-hidenseek:Karma Character-2/Alien1 Animation Sprites/standard/1h_backslash.png.import
 
 [params]
 
