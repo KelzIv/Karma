@@ -7,10 +7,10 @@
 [ext_resource type="Texture2D" uid="uid://ixb6qlaibq7c" path="res://assets/tilesets/7_Villas_16x16.png" id="3_s2hr3"]
 [ext_resource type="Texture2D" uid="uid://biqaprgm4ca2l" path="res://assets/tilesets/3_City_Props_16x16.png" id="4_wts1m"]
 [ext_resource type="Texture2D" uid="uid://c4w18h1xsdvkx" path="res://assets/light/2d_lights_and_shadows_neutral_point_light.webp" id="5_eunuk"]
-[ext_resource type="PackedScene" uid="uid://530aiy7mhonc" path="res://scenes/props/lamp.tscn" id="5_r57yq"]
+[ext_resource type="PackedScene" uid="uid://530aiy7mhonc" path="res://scenes/levels/night_level/props/lamp.tscn" id="5_r57yq"]
 [ext_resource type="PackedScene" uid="uid://bd2fmgdowfq8r" path="res://scenes/characters/iso_dead.tscn" id="7_vj3bm"]
 [ext_resource type="Script" path="res://scripts/light_flicker_effect.gd" id="8_sb74p"]
-[ext_resource type="PackedScene" uid="uid://bqa646eyy8h8j" path="res://scenes/props/broken_lamp.tscn" id="10_61yvu"]
+[ext_resource type="PackedScene" uid="uid://bqa646eyy8h8j" path="res://scenes/levels/night_level/props/broken_lamp.tscn" id="10_61yvu"]
 [ext_resource type="AudioStream" uid="uid://cjxp1h1r1l400" path="res://sound/freesound_community-ambience-night-field-cricket-01-7015.mp3" id="11_ulrqd"]
 [ext_resource type="Script" path="res://scripts/light_pulse_effect.gd" id="12_rnxeo"]
 

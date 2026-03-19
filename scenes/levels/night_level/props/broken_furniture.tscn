@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://bfn2x7h86ly4p"]
+
+[ext_resource type="Texture2D" uid="uid://ssyc50srjyhh" path="res://assets/tilesets/home_interior/objects_modern_interiors.png" id="1_bov87"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mwr0u"]
+size = Vector2(28, 44)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_njie1"]
+cull_mode = 1
+polygon = PackedVector2Array(-14, -19, -14, 18, 12, 18, 13, -19)
+
+[node name="BrokenFurniture" type="RigidBody2D"]
+mass = 5.17
+gravity_scale = 0.0
+lock_rotation = true
+linear_damp = 11.864
+
+[node name="BrokenFurniture" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("1_bov87")
+region_enabled = true
+region_rect = Rect2(160, 912, 32, 48)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_mwr0u")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+occluder = SubResource("OccluderPolygon2D_njie1")
