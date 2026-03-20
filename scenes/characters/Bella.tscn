@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://c5ny6iqof8nyc" path="res://assets/sprites/Karma Character/Bella Animation Sprites/main/walk.png" id="2_i620c"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6rl3v"]
-size = Vector2(32, 64)
+size = Vector2(24, 31)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fwxxm"]
 atlas = ExtResource("1_1cax1")
@@ -360,7 +360,7 @@ animations = [{
 [node name="Bella" type="CharacterBody2D"]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(2, 1)
+position = Vector2(1, 17.5)
 shape = SubResource("RectangleShape2D_6rl3v")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
