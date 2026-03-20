@@ -1,4 +1,4 @@
-[gd_scene load_steps=34 format=3 uid="uid://5l38j81gxkhn"]
+[gd_scene load_steps=39 format=3 uid="uid://5l38j81gxkhn"]
 
 [ext_resource type="Texture2D" uid="uid://cy0a0ur1ts2qb" path="res://assets/tilesets/Godot_Autotiles_16x16.png" id="1_pyaf2"]
 [ext_resource type="Texture2D" uid="uid://c7ysftj82nu44" path="res://assets/tilesets/1_Terrains_and_Fences_16x16.png" id="2_yjimt"]
@@ -17,6 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://djvvfcancos8d" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Postman_16x16_1.png" id="12_b3ek2"]
 [ext_resource type="PackedScene" uid="uid://blwvmq17scal8" path="res://scenes/characters/Iso.tscn" id="16_lqrni"]
 [ext_resource type="PackedScene" uid="uid://pybkjju3q3b" path="res://scenes/characters/Bella.tscn" id="17_8ihoj"]
+[ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/level1.gd" id="18_gfhxj"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_g5lo2"]
 
@@ -79260,6 +79261,70 @@ sources/12 = SubResource("TileSetAtlasSource_nly7m")
 sources/13 = SubResource("TileSetAtlasSource_4dqva")
 sources/14 = SubResource("TileSetAtlasSource_lq7ei")
 
+[sub_resource type="Animation" id="Animation_lg42m"]
+resource_name = "fade_black"
+length = 4.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/black screen:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2.05, 3.01, 4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0.00392157), Color(0, 0, 0, 1), Color(0, 0, 0, 1), Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bella:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.02, 1.03, 2.01, 3.07, 4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1025, 584), Vector2(1015, 524), Vector2(1088, 466), Vector2(1073, 437), Vector2(1073, 437)]
+}
+
+[sub_resource type="Animation" id="Animation_q8863"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/black screen:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0.00392157)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bella:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1025, 584)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0i2fy"]
+_data = {
+"RESET": SubResource("Animation_q8863"),
+"fade_black": SubResource("Animation_lg42m")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g8thc"]
+size = Vector2(111, 38)
+
 [node name="root" type="Node2D"]
 
 [node name="TileMap" type="TileMap" parent="."]
@@ -79280,9 +79345,9 @@ layer_4/name = "npcs"
 layer_4/z_index = 5
 layer_4/tile_data = PackedInt32Array(1245191, 1245193, 24, 1310727, 1245193, 25, 2228246, 327689, 30, 2293782, 327689, 31, 458797, 393225, 8, 524333, 393225, 9, 262171, 1245193, 16, 327707, 1245193, 17, 262212, 655370, 36, 327748, 655370, 37, 1507331, 458762, 26, 1572867, 458762, 27, 196670, 1507339, 30, 262206, 1507339, 31, 983069, 196619, 24, 1048605, 196619, 25, 196661, 655371, 14, 262197, 655371, 15, 262203, 393228, 12, 327739, 393228, 13, 983085, 524300, 8, 1048621, 524300, 9, 1703982, 786444, 16, 1769518, 786444, 17, 2621452, 720908, 14, 2686988, 720908, 15, 1114127, 720908, 14, 1179663, 720908, 15, 1310737, 786442, 16, 1376273, 786442, 17, 2490383, 327693, 16, 2555919, 327693, 17, 1703972, 1507339, 16, 1769508, 1507339, 17, 393228, 1310733, 4, 458764, 1310733, 5, 2555930, 131086, 0, 2621466, 131086, 1, 2359345, 1048590, 6, 2424881, 1048590, 7, 2621479, 524302, 4, 2687015, 524302, 5, 2490405, 1245198, 2, 2555941, 1245198, 3)
 
-[node name="Iso" parent="." instance=ExtResource("16_lqrni")]
+[node name="Iso" parent="." groups=["player"] instance=ExtResource("16_lqrni")]
 z_index = 2
-position = Vector2(1268, 649)
+position = Vector2(1253, 649)
 scale = Vector2(0.5, 0.5)
 
 [node name="Camera2D" type="Camera2D" parent="." node_paths=PackedStringArray("player")]
@@ -79294,16 +79359,49 @@ script = ExtResource("5_x0lme")
 player = NodePath("../Iso")
 
 [node name="hiding spot1" parent="." instance=ExtResource("17_8ihoj")]
+visible = false
 z_index = 2
 position = Vector2(1073, 433)
 scale = Vector2(0.3, 0.3)
 
 [node name="hiding spot 2" parent="." instance=ExtResource("17_8ihoj")]
+visible = false
 z_index = 2
 position = Vector2(247, 428)
 scale = Vector2(0.3, 0.3)
 
 [node name="hiding spot 3" parent="." instance=ExtResource("17_8ihoj")]
+visible = false
 z_index = 2
 position = Vector2(563, 250)
 scale = Vector2(0.3, 0.3)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_0i2fy")
+}
+
+[node name="level1" type="Area2D" parent="."]
+z_index = 2
+position = Vector2(985, 602)
+script = ExtResource("18_gfhxj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level1"]
+position = Vector2(-1.5, -7)
+shape = SubResource("RectangleShape2D_g8thc")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="black screen" type="ColorRect" parent="CanvasLayer"]
+z_index = 5
+offset_left = -5.0
+offset_right = 1278.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 0.00392157)
+
+[node name="Bella" parent="." instance=ExtResource("17_8ihoj")]
+z_index = 2
+position = Vector2(1025, 584)
+scale = Vector2(0.3, 0.3)
+
+[connection signal="body_entered" from="level1" to="level1" method="_on_body_entered"]
