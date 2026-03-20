@@ -451,18 +451,21 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qwc7g"]
-size = Vector2(22, 26)
+size = Vector2(20.5, 20)
 
 [node name="Iso" type="CharacterBody2D"]
+y_sort_enabled = true
 texture_filter = 1
 script = ExtResource("1_bsh4q")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+y_sort_enabled = true
 position = Vector2(-0.25, 0)
 scale = Vector2(0.992063, 1)
 sprite_frames = SubResource("SpriteFrames_xlg1c")
 animation = &"walk_right"
+offset = Vector2(0, -12.32)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-1, 17)
+position = Vector2(0, 8)
 shape = SubResource("RectangleShape2D_qwc7g")

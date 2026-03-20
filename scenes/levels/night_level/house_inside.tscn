@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://drpsf6b6cpuas" path="res://assets/tilesets/home_interior/TopDownHouse_FurnitureState1.png" id="4_f132v"]
 [ext_resource type="Texture2D" uid="uid://dackxlmgogign" path="res://assets/tilesets/home_interior/interiors_demo.png" id="5_o7wlj"]
 [ext_resource type="Texture2D" uid="uid://c4w18h1xsdvkx" path="res://assets/light/2d_lights_and_shadows_neutral_point_light.webp" id="6_308kg"]
-[ext_resource type="PackedScene" uid="uid://bd2fmgdowfq8r" path="res://scenes/characters/iso_dead.tscn" id="6_gle3m"]
+[ext_resource type="PackedScene" uid="uid://blwvmq17scal8" path="res://scenes/characters/Iso.tscn" id="8_p53t5"]
 [ext_resource type="Script" path="res://scripts/light_pulse_effect.gd" id="8_srjjc"]
 [ext_resource type="AudioStream" uid="uid://bksus78lraokd" path="res://sound/alex_jauk-windy-night-forest-ambience-211715.mp3" id="9_3q4gy"]
 [ext_resource type="AudioStream" uid="uid://bitoag8fpi6vr" path="res://sound/poweroff.mp3" id="10_bopfa"]
@@ -5622,9 +5622,15 @@ layer_4/y_sort_origin = 2
 layer_4/z_index = 1
 layer_4/tile_data = PackedInt32Array(2031635, 983041, 53, 2097171, 983041, 54, 1835054, 327684, 2, 1900590, 327684, 3, 1835055, 393220, 2, 1900591, 393220, 3, 2424862, 4, 10, 2490398, 4, 11, 2228268, 1, 53, 2293804, 1, 54, 1114155, 393217, 57, 1179691, 393217, 58, 1179695, 4, 10, 1245231, 4, 11, 1638441, 65540, 3, 1638442, 65540, 3, 1638443, 131076, 3, 1572904, 4, 2, 1638440, 4, 3, 1572905, 65540, 2, 1572906, 65540, 2, 1572907, 131076, 2, 1179690, 983045, 6, 2424861, 458757, 10)
 
-[node name="Iso" parent="Node2D" instance=ExtResource("6_gle3m")]
+[node name="Iso" parent="Node2D" instance=ExtResource("8_p53t5")]
 position = Vector2(536, 603)
-metadata/_edit_group_ = true
+scale = Vector2(0.5, 0.5)
+
+[node name="AnimatedSprite2D" parent="Node2D/Iso" index="0"]
+z_index = 1
+
+[node name="CollisionShape2D" parent="Node2D/Iso" index="1"]
+position = Vector2(0, 7)
 
 [node name="Camera2D" type="Camera2D" parent="Node2D/Iso"]
 zoom = Vector2(3, 3)
@@ -5633,10 +5639,19 @@ limit_top = 255
 limit_right = 872
 limit_bottom = 647
 
+[node name="SelfLight" type="PointLight2D" parent="Node2D/Iso"]
+scale = Vector2(0.84375, 0.624999)
+color = Color(0.670588, 0.270588, 1, 1)
+energy = 0.7
+texture = ExtResource("6_308kg")
+script = ExtResource("8_srjjc")
+min_energy = 0.3
+max_energy = 0.7
+
 [node name="Flashlight" type="PointLight2D" parent="Node2D/Iso"]
 visible = false
 position = Vector2(0, 1)
-scale = Vector2(0.859375, 0.719407)
+scale = Vector2(1.5625, 1.28906)
 color = Color(1, 0.968627, 0.929412, 1)
 energy = 0.8
 shadow_enabled = true
@@ -5647,13 +5662,6 @@ scale = Vector2(0.979299, 0.722543)
 color = Color(1, 0.968627, 0.929412, 1)
 energy = 0.29
 texture = ExtResource("6_308kg")
-
-[node name="SelfLight" type="PointLight2D" parent="Node2D/Iso"]
-scale = Vector2(0.429687, 0.429687)
-color = Color(1, 0.345098, 0.992157, 1)
-shadow_enabled = true
-texture = ExtResource("6_308kg")
-script = ExtResource("8_srjjc")
 
 [node name="Occluders" type="Node2D" parent="."]
 
@@ -5718,3 +5726,5 @@ shape = SubResource("RectangleShape2D_2oifw")
 [connection signal="body_entered" from="Checkpoint1" to="." method="_on_checkpoint_1_body_entered"]
 [connection signal="body_entered" from="Checkpoint2" to="." method="_on_checkpoint_2_body_entered"]
 [connection signal="body_entered" from="Checkpoint3" to="." method="_on_checkpoint_3_body_entered"]
+
+[editable path="Node2D/Iso"]

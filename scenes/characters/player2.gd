@@ -34,7 +34,7 @@ func _physics_process(_delta: float) -> void:
 			collider.apply_central_impulse(-collision.get_normal() * push_force)
 			
 	move_and_slide()
-	#update_animation(direction)
+	update_animation(direction)
 
 func update_animation(direction: Vector2) -> void:
 	var anim_name := ""
