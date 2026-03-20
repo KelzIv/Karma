@@ -7,6 +7,7 @@ var stop_following = false
 @export var hide : AnimationPlayer
 @export var anim : AnimationPlayer
 @onready var follower_sprite = follower.get_node("AnimatedSprite2D")
+@onready var follower_collision = follower.get_node("CollisionShape2D")
 
 @export var follow_distance = 20.0
 @export var follow_speed = 5.0
@@ -48,3 +49,12 @@ func _on_level_1_body_entered(body):
 			stop_following = true
 			anim.play("fade_black")
 			hide.play("hide_first")
+			
+func freeze_player():
+	player.set_process(false)
+	player.set_physics_process(false)
+		
+func unfreeze_player():
+	player.set_process(true)
+	player.set_physics_process(true)
+
