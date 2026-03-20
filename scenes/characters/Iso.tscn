@@ -451,7 +451,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qwc7g"]
-size = Vector2(32, 51)
+size = Vector2(22, 26)
 
 [node name="Iso" type="CharacterBody2D"]
 texture_filter = 1
@@ -464,5 +464,5 @@ sprite_frames = SubResource("SpriteFrames_xlg1c")
 animation = &"walk_right"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, 4.5)
+position = Vector2(-1, 17)
 shape = SubResource("RectangleShape2D_qwc7g")
