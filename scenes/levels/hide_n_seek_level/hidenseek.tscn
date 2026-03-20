@@ -79260,6 +79260,7 @@ sources/14 = SubResource("TileSetAtlasSource_lq7ei")
 [node name="root" type="Node2D"]
 
 [node name="TileMap" type="TileMap" parent="."]
+texture_filter = 1
 tile_set = SubResource("TileSet_jiadf")
 format = 2
 layer_0/name = "ground"

@@ -343,6 +343,7 @@ animations = [{
 size = Vector2(37, 59)
 
 [node name="Terrorist" type="CharacterBody2D"]
+texture_filter = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_ffeq0")

@@ -358,11 +358,13 @@ animations = [{
 }]
 
 [node name="Alien3" type="CharacterBody2D"]
+texture_filter = 1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, 7)
 shape = SubResource("RectangleShape2D_s8ff8")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_3leqe")
 animation = &"idle_down"

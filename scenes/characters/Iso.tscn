@@ -454,6 +454,7 @@ animations = [{
 size = Vector2(32, 51)
 
 [node name="Iso" type="CharacterBody2D"]
+texture_filter = 1
 script = ExtResource("1_bsh4q")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
