@@ -358,6 +358,7 @@ animations = [{
 size = Vector2(34, 58)
 
 [node name="Ava" type="CharacterBody2D"]
+texture_filter = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_22854")

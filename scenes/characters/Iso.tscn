@@ -1,6 +1,6 @@
 [gd_scene load_steps=63 format=3 uid="uid://blwvmq17scal8"]
 
-[ext_resource type="Script" path="res://scenes/characters/player2.gd" id="1_ldpa4"]
+[ext_resource type="Script" path="res://scenes/characters/player.gd" id="1_bsh4q"]
 [ext_resource type="Texture2D" uid="uid://3u3bu8ispgth" path="res://assets/sprites/Karma Character/Iso Animation Sprites/main/climb.png" id="2_txtor"]
 [ext_resource type="Texture2D" uid="uid://2p1qhqg5gj2c" path="res://assets/sprites/Karma Character/Iso Animation Sprites/main/idle.png" id="3_isja6"]
 [ext_resource type="Texture2D" uid="uid://c14ja1mf6tgbf" path="res://assets/sprites/Karma Character/Iso Animation Sprites/main/walk.png" id="3_ysg83"]
@@ -451,17 +451,21 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qwc7g"]
-size = Vector2(22, 26)
+size = Vector2(20.5, 20)
 
 [node name="Iso" type="CharacterBody2D"]
-script = ExtResource("1_ldpa4")
+y_sort_enabled = true
+texture_filter = 1
+script = ExtResource("1_bsh4q")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+y_sort_enabled = true
 position = Vector2(-0.25, 0)
 scale = Vector2(0.992063, 1)
 sprite_frames = SubResource("SpriteFrames_xlg1c")
 animation = &"walk_right"
+offset = Vector2(0, -12.32)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-1, 17)
+position = Vector2(0, 8)
 shape = SubResource("RectangleShape2D_qwc7g")

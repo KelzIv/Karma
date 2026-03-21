@@ -392,6 +392,7 @@ animations = [{
 size = Vector2(30, 50)
 
 [node name="Alien2" type="CharacterBody2D"]
+texture_filter = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_hp824")

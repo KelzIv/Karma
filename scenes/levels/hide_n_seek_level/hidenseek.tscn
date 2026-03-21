@@ -79417,6 +79417,7 @@ hide = NodePath("hide1")
 anim = NodePath("fade")
 
 [node name="TileMap" type="TileMap" parent="."]
+texture_filter = 1
 tile_set = SubResource("TileSet_jiadf")
 format = 2
 layer_0/name = "ground"
