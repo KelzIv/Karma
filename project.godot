@@ -32,15 +32,17 @@ directories/dch_directory={
 "dialogue/Iso": "res://dialogue/Iso.dch"
 }
 directories/dtl_directory={
-"hns_one": "res://hns_one.dtl",
+"hns_one": "res://timelines/hns_one.dtl",
+"hns_two": "res://timelines/hns_two.dtl",
 "nothere": "res://timelines/nothere.dtl",
 "stay": "res://timelines/stay.dtl",
 "test timeline": "res://dialogue/test timeline.dtl"
 }
 layout/style_list=["res://addons/dialogue style.tres"]
 layout/default_style="res://addons/dialogue style.tres"
-glossary/default_case_sensitive=true
-variables={}
+variables={
+"times_caught": 0
+}
 extensions_folder="res://addons/dialogic_additions"
 text/letter_speed=0.01
 text/initial_text_reveal_skippable=true
