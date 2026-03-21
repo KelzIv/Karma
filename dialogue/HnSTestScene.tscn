@@ -1,27 +1,28 @@
-[gd_scene load_steps=34 format=3 uid="uid://bfsggv440nb7g"]
+[gd_scene load_steps=35 format=3 uid="uid://bfsggv440nb7g"]
 
-[ext_resource type="Texture2D" uid="uid://cy0a0ur1ts2qb" path="res://assets/tilesets/Godot_Autotiles_16x16.png" id="1_8u1x8"]
-[ext_resource type="Texture2D" uid="uid://c7ysftj82nu44" path="res://assets/tilesets/1_Terrains_and_Fences_16x16.png" id="2_dervn"]
-[ext_resource type="Texture2D" uid="uid://6kdebxem1x4w" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Postman_16x16_2.png" id="3_a2727"]
-[ext_resource type="Texture2D" uid="uid://v8454q4tyjmu" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Scout_16x16_2.png" id="4_ujldw"]
-[ext_resource type="Texture2D" uid="uid://iwvdgwu2txmq" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Scout_16x16_3.png" id="5_jl5gp"]
-[ext_resource type="Texture2D" uid="uid://duwjl66hqp83v" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Scout_16x16_6.png" id="6_0ugie"]
-[ext_resource type="Texture2D" uid="uid://dv1c2pwl56oy" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Swimmers_16x16.png" id="7_uoc76"]
-[ext_resource type="Texture2D" uid="uid://biqaprgm4ca2l" path="res://assets/tilesets/3_City_Props_16x16.png" id="8_t1min"]
-[ext_resource type="Texture2D" uid="uid://box8wp4tjtnbg" path="res://assets/tilesets/13_School_16x16.png" id="9_ewd5l"]
-[ext_resource type="Texture2D" uid="uid://ixb6qlaibq7c" path="res://assets/tilesets/7_Villas_16x16.png" id="10_1q3oi"]
-[ext_resource type="Texture2D" uid="uid://dtnjlow33d11r" path="res://assets/tilesets/10_Vehicles_16x16.png" id="11_cfsma"]
-[ext_resource type="Texture2D" uid="uid://batbaidlxm067" path="res://assets/tilesets/21_Beach_16x16.png" id="12_w1dxf"]
-[ext_resource type="Texture2D" uid="uid://m8rf3yafdt0o" path="res://assets/tilesets/11_Camping_16x16.png" id="13_024u0"]
-[ext_resource type="Texture2D" uid="uid://djvvfcancos8d" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Postman_16x16_1.png" id="14_elaxr"]
-[ext_resource type="PackedScene" uid="uid://blwvmq17scal8" path="res://scenes/characters/Iso.tscn" id="15_e8wjo"]
-[ext_resource type="Script" path="res://scripts/global/Camera2D.gd" id="16_b5gwg"]
-[ext_resource type="PackedScene" uid="uid://pybkjju3q3b" path="res://scenes/characters/Bella.tscn" id="17_tgehm"]
+[ext_resource type="Texture2D" uid="uid://cy0a0ur1ts2qb" path="res://assets/tilesets/Godot_Autotiles_16x16.png" id="1_1xwjl"]
+[ext_resource type="Texture2D" uid="uid://c7ysftj82nu44" path="res://assets/tilesets/1_Terrains_and_Fences_16x16.png" id="2_x7ro7"]
+[ext_resource type="Texture2D" uid="uid://6kdebxem1x4w" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Postman_16x16_2.png" id="3_c3h6a"]
+[ext_resource type="Texture2D" uid="uid://v8454q4tyjmu" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Scout_16x16_2.png" id="4_agx14"]
+[ext_resource type="Texture2D" uid="uid://iwvdgwu2txmq" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Scout_16x16_3.png" id="5_6muse"]
+[ext_resource type="Texture2D" uid="uid://duwjl66hqp83v" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Scout_16x16_6.png" id="6_5es30"]
+[ext_resource type="Texture2D" uid="uid://dv1c2pwl56oy" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Swimmers_16x16.png" id="7_kywgf"]
+[ext_resource type="Texture2D" uid="uid://biqaprgm4ca2l" path="res://assets/tilesets/3_City_Props_16x16.png" id="8_d8k55"]
+[ext_resource type="Texture2D" uid="uid://box8wp4tjtnbg" path="res://assets/tilesets/13_School_16x16.png" id="9_wekcp"]
+[ext_resource type="Texture2D" uid="uid://ixb6qlaibq7c" path="res://assets/tilesets/7_Villas_16x16.png" id="10_rbckq"]
+[ext_resource type="Texture2D" uid="uid://dtnjlow33d11r" path="res://assets/tilesets/10_Vehicles_16x16.png" id="11_7iyi0"]
+[ext_resource type="Texture2D" uid="uid://batbaidlxm067" path="res://assets/tilesets/21_Beach_16x16.png" id="12_5euec"]
+[ext_resource type="Texture2D" uid="uid://m8rf3yafdt0o" path="res://assets/tilesets/11_Camping_16x16.png" id="13_7nrd6"]
+[ext_resource type="Texture2D" uid="uid://djvvfcancos8d" path="res://assets/Characters_16x16/Modern_Exteriors_Characters_Postman_16x16_1.png" id="14_8oufr"]
+[ext_resource type="PackedScene" uid="uid://blwvmq17scal8" path="res://scenes/characters/Iso.tscn" id="15_hx2ty"]
+[ext_resource type="Script" path="res://scripts/global/Camera2D.gd" id="16_864wo"]
+[ext_resource type="PackedScene" uid="uid://pybkjju3q3b" path="res://scenes/characters/Bella.tscn" id="17_dt8cr"]
+[ext_resource type="Script" path="res://dialogue/AnimationPlayer.gd" id="18_mpn7l"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_g5lo2"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bkxer"]
-texture = ExtResource("1_8u1x8")
+texture = ExtResource("1_1xwjl")
 0:0/0 = 0
 0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 0:0/0/physics_layer_0/angular_velocity = 0.0
@@ -3681,7 +3682,7 @@ texture = ExtResource("1_8u1x8")
 11:103/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7uc70"]
-texture = ExtResource("2_dervn")
+texture = ExtResource("2_x7ro7")
 1:1/0 = 0
 1:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 1:1/0/physics_layer_0/angular_velocity = 0.0
@@ -7529,7 +7530,7 @@ texture = ExtResource("2_dervn")
 29:73/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vvhk1"]
-texture = ExtResource("3_a2727")
+texture = ExtResource("3_c3h6a")
 0:0/0 = 0
 0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 0:0/0/physics_layer_0/angular_velocity = 0.0
@@ -10754,7 +10755,7 @@ texture = ExtResource("3_a2727")
 15:39/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hopo1"]
-texture = ExtResource("4_ujldw")
+texture = ExtResource("4_agx14")
 0:0/0 = 0
 0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 0:0/0/physics_layer_0/angular_velocity = 0.0
@@ -13874,7 +13875,7 @@ texture = ExtResource("4_ujldw")
 12:39/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nly7m"]
-texture = ExtResource("5_jl5gp")
+texture = ExtResource("5_6muse")
 0:0/0 = 0
 0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 0:0/0/physics_layer_0/angular_velocity = 0.0
@@ -16994,7 +16995,7 @@ texture = ExtResource("5_jl5gp")
 12:39/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4dqva"]
-texture = ExtResource("6_0ugie")
+texture = ExtResource("6_5es30")
 0:0/0 = 0
 0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 0:0/0/physics_layer_0/angular_velocity = 0.0
@@ -20231,7 +20232,7 @@ texture = ExtResource("6_0ugie")
 15:39/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lq7ei"]
-texture = ExtResource("7_uoc76")
+texture = ExtResource("7_kywgf")
 0:0/0 = 0
 0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 0:0/0/physics_layer_0/angular_velocity = 0.0
@@ -20810,7 +20811,7 @@ texture = ExtResource("7_uoc76")
 23:7/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2vl5j"]
-texture = ExtResource("8_t1min")
+texture = ExtResource("8_d8k55")
 16:0/0 = 0
 16:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 16:0/0/physics_layer_0/angular_velocity = 0.0
@@ -33883,7 +33884,7 @@ texture = ExtResource("8_t1min")
 30:223/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_28xcx"]
-texture = ExtResource("9_ewd5l")
+texture = ExtResource("9_wekcp")
 10:1/0 = 0
 10:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 10:1/0/physics_layer_0/angular_velocity = 0.0
@@ -41537,7 +41538,7 @@ texture = ExtResource("9_ewd5l")
 31:115/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gndc4"]
-texture = ExtResource("10_1q3oi")
+texture = ExtResource("10_rbckq")
 2:0/0 = 0
 2:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 2:0/0/physics_layer_0/angular_velocity = 0.0
@@ -45498,7 +45499,7 @@ texture = ExtResource("10_1q3oi")
 21:56/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_la2p0"]
-texture = ExtResource("11_cfsma")
+texture = ExtResource("11_7iyi0")
 4:0/0 = 0
 4:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 4:0/0/physics_layer_0/angular_velocity = 0.0
@@ -56970,7 +56971,7 @@ texture = ExtResource("11_cfsma")
 21:167/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kfiig"]
-texture = ExtResource("12_w1dxf")
+texture = ExtResource("12_5euec")
 20:0/0 = 0
 20:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 20:0/0/physics_layer_0/angular_velocity = 0.0
@@ -64089,7 +64090,7 @@ texture = ExtResource("12_w1dxf")
 23:124/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c5sq8"]
-texture = ExtResource("13_024u0")
+texture = ExtResource("13_7nrd6")
 22:0/0 = 0
 22:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 22:0/0/physics_layer_0/angular_velocity = 0.0
@@ -76135,7 +76136,7 @@ texture = ExtResource("13_024u0")
 16:180/0/physics_layer_0/angular_velocity = 0.0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_grexg"]
-texture = ExtResource("14_elaxr")
+texture = ExtResource("14_8oufr")
 0:0/0 = 0
 0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
 0:0/0/physics_layer_0/angular_velocity = 0.0
@@ -79281,7 +79282,7 @@ layer_4/name = "npcs"
 layer_4/z_index = 5
 layer_4/tile_data = PackedInt32Array(1245191, 1245193, 24, 1310727, 1245193, 25, 2228246, 327689, 30, 2293782, 327689, 31, 458797, 393225, 8, 524333, 393225, 9, 262171, 1245193, 16, 327707, 1245193, 17, 262212, 655370, 36, 327748, 655370, 37, 1507331, 458762, 26, 1572867, 458762, 27, 196670, 1507339, 30, 262206, 1507339, 31, 983069, 196619, 24, 1048605, 196619, 25, 196661, 655371, 14, 262197, 655371, 15, 262203, 393228, 12, 327739, 393228, 13, 983085, 524300, 8, 1048621, 524300, 9, 1703982, 786444, 16, 1769518, 786444, 17, 2621452, 720908, 14, 2686988, 720908, 15, 1114127, 720908, 14, 1179663, 720908, 15, 1310737, 786442, 16, 1376273, 786442, 17, 2490383, 327693, 16, 2555919, 327693, 17, 1703972, 1507339, 16, 1769508, 1507339, 17, 393228, 1310733, 4, 458764, 1310733, 5, 2555930, 131086, 0, 2621466, 131086, 1, 2359345, 1048590, 6, 2424881, 1048590, 7, 2621479, 524302, 4, 2687015, 524302, 5, 2490405, 1245198, 2, 2555941, 1245198, 3)
 
-[node name="Iso" parent="." instance=ExtResource("15_e8wjo")]
+[node name="Iso" parent="." instance=ExtResource("15_hx2ty")]
 z_index = 2
 position = Vector2(1268, 649)
 scale = Vector2(0.5, 0.5)
@@ -79291,20 +79292,23 @@ z_index = 5
 position = Vector2(1066, 600)
 zoom = Vector2(3, 3)
 process_callback = 0
-script = ExtResource("16_b5gwg")
+script = ExtResource("16_864wo")
 player = NodePath("../Iso")
 
-[node name="hiding spot1" parent="." instance=ExtResource("17_tgehm")]
+[node name="hiding spot1" parent="." instance=ExtResource("17_dt8cr")]
 z_index = 2
 position = Vector2(1073, 433)
 scale = Vector2(0.3, 0.3)
 
-[node name="hiding spot 2" parent="." instance=ExtResource("17_tgehm")]
+[node name="hiding spot 2" parent="." instance=ExtResource("17_dt8cr")]
 z_index = 2
 position = Vector2(247, 428)
 scale = Vector2(0.3, 0.3)
 
-[node name="hiding spot 3" parent="." instance=ExtResource("17_tgehm")]
+[node name="hiding spot 3" parent="." instance=ExtResource("17_dt8cr")]
 z_index = 2
 position = Vector2(563, 250)
 scale = Vector2(0.3, 0.3)
+
+[node name="Dialogic Test" type="AnimationPlayer" parent="."]
+script = ExtResource("18_mpn7l")
