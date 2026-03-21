@@ -5,7 +5,7 @@ Iso: *She got a little better, I guess. Should I tell her I found her?*
 	Bella: No fair! You cheated!
 	Bella: I wanna try again  >\:(\
 There is no way you'll find me this time! This will be my best spot!
-	Iso: *oops. It seems like she really wanted to win that round.*
+	Iso: *Oops. It seems like she really wanted to win that round.*
 - NO
 	do PlayerKarma.add(1)
 	Bella: HAHAHAHA!\

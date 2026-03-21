@@ -3,7 +3,7 @@ Iso: *Oh, she's right here in the open. Should I say that I found her?*
 	set {times_caught} += 1
 	Bella: Aww mannnnn, you found me!!
 	Bella: One more time, one more time! You won't find me in my next spot!
-	Iso: *hmm, should I let her win the next one?*
+	Iso: *Hmm, should I let her win the next one?*
 - NO
 	do PlayerKarma.add(1)
 	Bella: HAHA! I won the first round!\
