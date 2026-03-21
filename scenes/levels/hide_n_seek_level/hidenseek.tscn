@@ -1,4 +1,4 @@
-[gd_scene load_steps=55 format=3 uid="uid://5l38j81gxkhn"]
+[gd_scene load_steps=57 format=3 uid="uid://5l38j81gxkhn"]
 
 [ext_resource type="Texture2D" uid="uid://cy0a0ur1ts2qb" path="res://assets/tilesets/Godot_Autotiles_16x16.png" id="1_pyaf2"]
 [ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/hidenseek.gd" id="1_y85kr"]
@@ -22,6 +22,7 @@
 [ext_resource type="Script" path="res://scenes/characters/BellaFollow.gd" id="20_ecbhk"]
 [ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/nothere.gd" id="21_vcilk"]
 [ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/bella!.gd" id="22_xl73c"]
+[ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/Main UI.gd" id="23_2kj3j"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_g5lo2"]
 
@@ -79412,6 +79413,10 @@ size = Vector2(56, 32)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_03f2u"]
 size = Vector2(36, 32)
 
+[sub_resource type="LabelSettings" id="LabelSettings_rd2mx"]
+font_size = 50
+shadow_size = 5
+
 [node name="root" type="Node2D" node_paths=PackedStringArray("player", "follower", "hide", "anim")]
 position = Vector2(126, 56)
 script = ExtResource("1_y85kr")
@@ -79567,5 +79572,9 @@ offset_bottom = 40.0
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 23.0
+text = "Find Bella: 30"
+label_settings = SubResource("LabelSettings_rd2mx")
+script = ExtResource("23_2kj3j")
 
 [connection signal="body_entered" from="level1" to="." method="_on_level_1_body_entered"]
+[connection signal="timeout" from="level1 interactables/Lv1 Timer" to="UI Control/Main UI" method="_on_lv_1_timer_timeout"]
