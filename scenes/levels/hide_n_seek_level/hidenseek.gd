@@ -50,7 +50,7 @@ func _on_level_1_body_entered(body):
 			stop_following = true
 			anim.play("fade_black")
 			hide.play("hide_first")
-			
+
 func freeze_player():
 	player.set_process(false)
 	player.set_physics_process(false)
