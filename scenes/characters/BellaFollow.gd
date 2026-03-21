@@ -12,6 +12,8 @@ func _ready():
 	# Disable collision so she doesn't get stuck
 	bella_collision.disabled = true
 	position = iso.position
+	Dialogic.signal_event.connect(_on_dialogic_signal)
+
 
 # Credits: https://www.youtube.com/watch?v=7ZAF_fn3VOc
 
@@ -50,3 +52,7 @@ func update_animation():
 				sprite.play("walk_left")
 	else:
 		sprite.play("idle_down") # good for now
+		
+func _on_dialogic_signal(argument):
+	if argument == "done":
+		following = true

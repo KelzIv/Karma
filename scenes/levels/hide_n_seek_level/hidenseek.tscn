@@ -1,4 +1,4 @@
-[gd_scene load_steps=57 format=3 uid="uid://5l38j81gxkhn"]
+[gd_scene load_steps=61 format=3 uid="uid://5l38j81gxkhn"]
 
 [ext_resource type="Texture2D" uid="uid://cy0a0ur1ts2qb" path="res://assets/tilesets/Godot_Autotiles_16x16.png" id="1_pyaf2"]
 [ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/hidenseek.gd" id="1_y85kr"]
@@ -23,6 +23,7 @@
 [ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/nothere.gd" id="21_vcilk"]
 [ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/bella!.gd" id="22_xl73c"]
 [ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/Main UI.gd" id="23_2kj3j"]
+[ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/exit.gd" id="23_xuwon"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_g5lo2"]
 
@@ -79367,6 +79368,48 @@ tracks/0/keys = {
 "update": 0,
 "values": [Color(0, 0, 0, 0.00392157)]
 }
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("level1 interactables/exit")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_start_level"
+}]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("level2 interactables/exit")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_start_level"
+}]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("level3 interactables/exit")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_start_level"
+}]
+}
 
 [sub_resource type="Animation" id="Animation_lg42m"]
 resource_name = "fade_black"
@@ -79413,9 +79456,18 @@ size = Vector2(56, 32)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_03f2u"]
 size = Vector2(36, 32)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mwgg8"]
+size = Vector2(32, 34)
+
 [sub_resource type="LabelSettings" id="LabelSettings_rd2mx"]
 font_size = 50
 shadow_size = 5
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xkgqt"]
+size = Vector2(69, 33)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_41knw"]
+size = Vector2(54, 38)
 
 [node name="root" type="Node2D" node_paths=PackedStringArray("player", "follower", "hide", "anim")]
 position = Vector2(126, 56)
@@ -79562,7 +79614,16 @@ shape = SubResource("RectangleShape2D_03f2u")
 
 [node name="Lv1 Timer" type="Timer" parent="level1 interactables"]
 
+[node name="exit" type="StaticBody2D" parent="level1 interactables" groups=["exits"]]
+position = Vector2(866, 511)
+script = ExtResource("23_xuwon")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level1 interactables/exit"]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_mwgg8")
+
 [node name="UI Control" type="Control" parent="."]
+z_index = 5
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
@@ -79576,5 +79637,41 @@ text = "Find Bella: 30"
 label_settings = SubResource("LabelSettings_rd2mx")
 script = ExtResource("23_2kj3j")
 
+[node name="level2" type="Area2D" parent="."]
+position = Vector2(330, 512)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level2"]
+position = Vector2(40, -1)
+shape = SubResource("RectangleShape2D_xkgqt")
+
+[node name="level3" type="Area2D" parent="."]
+position = Vector2(435, 224)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level3"]
+position = Vector2(-12, 1)
+shape = SubResource("RectangleShape2D_41knw")
+
+[node name="level2 interactables" type="Node2D" parent="."]
+
+[node name="exit" type="StaticBody2D" parent="level2 interactables" groups=["exits"]]
+position = Vector2(193, 401)
+script = ExtResource("23_xuwon")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level2 interactables/exit"]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_mwgg8")
+
+[node name="level3 interactables" type="Node2D" parent="."]
+
+[node name="exit" type="StaticBody2D" parent="level3 interactables" groups=["exits"]]
+position = Vector2(608, 113)
+script = ExtResource("23_xuwon")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level3 interactables/exit"]
+position = Vector2(-1, -1)
+shape = SubResource("RectangleShape2D_mwgg8")
+
 [connection signal="body_entered" from="level1" to="." method="_on_level_1_body_entered"]
 [connection signal="timeout" from="level1 interactables/Lv1 Timer" to="UI Control/Main UI" method="_on_lv_1_timer_timeout"]
+[connection signal="body_entered" from="level2" to="." method="_on_level_2_body_entered"]
+[connection signal="body_entered" from="level3" to="." method="_on_level_3_body_entered"]

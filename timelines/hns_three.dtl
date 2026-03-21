@@ -1,0 +1,33 @@
+if {active} == true:
+	if {times_caught} < 2:
+		Iso: *She really has  much better, should I find her?*
+	else:
+		Iso: *Wow, she actually sucks at this. Should I break her spirit and find her again?
+	- YES
+		set {times_caught} += 1
+		if {times_caught} == 3:
+			do PlayerKarma.subtract(2)
+			Bella: >\:(\
+You're no fun...
+			[wait time="2.0" hide_text="false"]
+			Bella: I want to do something else.
+		else:
+			do PlayerKarma.subtract(1)
+			Bella: Fineeeeee, you got me..
+			Bella: Mmmm... that was fun, but I was hoping to win 6 or 7 times.
+			Bella: Let's do something else now!
+	- NO
+		do PlayerKarma.add(2)
+		Bella: OH YEAH! SIX SEVEN SIX SEVEN SIX SEVEN!\
+I WIN!
+		Bella: I told you this was my best spot! bleh \:p
+		Bella: That was fun! Let's try something new now.
+	Bella: Oh, yeah! I brought our baseball stuff!
+	Iso: Oh, good idea! I can teach you the way Uncle Victor used to teach me if you'd like.
+	Bella: Yes, please! I want to try!
+	Iso: Okay! We'll need to get somewhere with a bit more space.
+	Iso: hmm...
+	[wait time="2.0" hide_text="false"]
+	Iso: Let's go up here! I know a good spot.
+	set {active} = false
+	[signal arg="done"]
