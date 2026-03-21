@@ -358,8 +358,8 @@ animations = [{
 }]
 
 [node name="Bella" type="CharacterBody2D"]
-position = Vector2(0, -5.485)
 texture_filter = 1
+position = Vector2(0, -5.485)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0.5, 2.25)

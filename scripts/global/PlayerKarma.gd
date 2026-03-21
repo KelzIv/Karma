@@ -28,6 +28,7 @@ var _karma_state_string: String = ""
 func _ready():
 	print("Karma system ready")
 	_karma = 0 # make sure it's 0
+	Dialogic.signal_event.connect(_on_dialogic_signal)
 	check_state()
 	karma_debug()
 
@@ -61,9 +62,16 @@ func check_state() -> State:
 		_karma_state = State.NEUTRAL
 		_karma_state_string = "NEUTRAL"
 	return _karma_state
+	
+func _on_dialogic_signal(arg):
+	if arg == "increase":
+		add(1)
+	if arg == "decrease":
+		subtract(1)
 
 ## Print the player's current karma level and state to the console
 func karma_debug():
 
 	print("Karma: " + str(_karma))
 	print("State: " + str(_karma_state) + " " + _karma_state_string)
+	
