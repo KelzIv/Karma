@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="DialogicStyle" load_steps=18 format=3 uid="uid://cb2nlhxcotu0v"]
+[gd_resource type="Resource" script_class="DialogicStyle" load_steps=18 format=3 uid="uid://c43mo75h0o5av"]
 
 [ext_resource type="Script" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="1_x6g06"]
 [ext_resource type="PackedScene" uid="uid://c1k5m0w3r40xf" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn" id="2_oy08u"]
@@ -27,7 +27,11 @@ overrides = {}
 [sub_resource type="Resource" id="Resource_1v1vk"]
 script = ExtResource("1_x6g06")
 scene = ExtResource("4_b3ymb")
-overrides = {}
+overrides = {
+"box_modulate_custom_color": "Color(0.164706, 0.0196078, 0.180392, 1)",
+"box_modulate_global_color": "false",
+"name_label_hide_when_no_character": "true"
+}
 
 [sub_resource type="Resource" id="Resource_0juem"]
 script = ExtResource("1_x6g06")
@@ -51,7 +55,7 @@ overrides = {}
 
 [resource]
 script = ExtResource("9_croev")
-name = "dialogue style"
+name = "Default Text Box"
 layer_list = Array[String](["10", "11", "12", "13", "14", "15", "16"])
 layer_info = {
 "": SubResource("Resource_1ri64"),
@@ -65,4 +69,4 @@ layer_info = {
 }
 base_overrides = {}
 layers = Array[ExtResource("1_x6g06")]([])
-metadata/_latest_layer = "13"
+metadata/_latest_layer = "12"
