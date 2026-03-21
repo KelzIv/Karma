@@ -45,6 +45,7 @@ var entered_already = false
 func _on_level_1_body_entered(body):
 	if !entered_already:
 		if body.is_in_group("player"):
+			follower.following = false
 			entered_already = true
 			stop_following = true
 			anim.play("fade_black")
