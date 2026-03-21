@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://ssyc50srjyhh" path="res://assets/tilesets/home_interior/objects_modern_interiors.png" id="1_bov87"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mwr0u"]
-size = Vector2(28, 44)
+size = Vector2(28, 41)
 
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_njie1"]
 cull_mode = 1

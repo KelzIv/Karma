@@ -39,4 +39,4 @@ func _on_checkpoint_2_body_entered(body):
 
 func _on_checkpoint_3_body_entered(body):
 	if !is_instance_valid(checkpoint_2):
-		get_tree().change_scene_to_file("res://scenes/levels/night_level/basement2.tscn")
+		get_tree().change_scene_to_file("res://scenes/levels/night_level/basement.tscn")
