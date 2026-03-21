@@ -28,7 +28,8 @@ directories/dch_directory={
 "Graves": "res://Karma Character-2/Bella Animation Sprites/Graves.dch",
 "Iso": "res://addons/Iso.dch",
 "Lucy": "res://Karma Character-2/Bella Animation Sprites/Lucy.dch",
-"Seth": "res://Karma Character-2/Bella Animation Sprites/Seth.dch"
+"Seth": "res://Karma Character-2/Bella Animation Sprites/Seth.dch",
+"dialogue/Iso": "res://dialogue/Iso.dch"
 }
 directories/dtl_directory={
 "darklevel timeline": "res://dialogue/darklevel timeline.dtl"
