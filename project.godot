@@ -33,6 +33,7 @@ directories/dch_directory={
 }
 directories/dtl_directory={
 "hns_one": "res://timelines/hns_one.dtl",
+"hns_three": "res://timelines/hns_three.dtl",
 "hns_two": "res://timelines/hns_two.dtl",
 "nothere": "res://timelines/nothere.dtl",
 "stay": "res://timelines/stay.dtl",
