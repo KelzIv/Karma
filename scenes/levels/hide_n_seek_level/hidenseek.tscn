@@ -1,4 +1,4 @@
-[gd_scene load_steps=72 format=3 uid="uid://5l38j81gxkhn"]
+[gd_scene load_steps=77 format=3 uid="uid://5l38j81gxkhn"]
 
 [ext_resource type="Texture2D" uid="uid://cy0a0ur1ts2qb" path="res://assets/tilesets/Godot_Autotiles_16x16.png" id="1_pyaf2"]
 [ext_resource type="Script" path="res://scenes/levels/hide_n_seek_level/hidenseek.gd" id="1_y85kr"]
@@ -79518,6 +79518,21 @@ size = Vector2(34, 37)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3u4cp"]
 size = Vector2(28, 25)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fy5l3"]
+size = Vector2(45, 56)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t41qn"]
+size = Vector2(96, 49)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uno1p"]
+size = Vector2(50, 47)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_766me"]
+size = Vector2(82, 57)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_57rut"]
+size = Vector2(69, 59)
+
 [node name="root" type="Node2D" node_paths=PackedStringArray("player", "follower", "hide", "anim")]
 position = Vector2(126, 56)
 script = ExtResource("1_y85kr")
@@ -79594,10 +79609,10 @@ shape = SubResource("RectangleShape2D_g8thc")
 
 [node name="black screen" type="ColorRect" parent="CanvasLayer"]
 z_index = 5
-offset_left = -7.0
-offset_top = -5.0
-offset_right = 1463.0
-offset_bottom = 839.0
+offset_left = 2.0
+offset_top = 7.0
+offset_right = 1472.0
+offset_bottom = 851.0
 color = Color(0, 0, 0, 0.00392157)
 
 [node name="Bella" parent="." node_paths=PackedStringArray("iso") instance=ExtResource("17_8ihoj")]
@@ -79773,6 +79788,51 @@ script = ExtResource("26_vj3pp")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="level3 interactables/bella3"]
 position = Vector2(4, -0.5)
 shape = SubResource("RectangleShape2D_3u4cp")
+
+[node name="cart" type="Area2D" parent="level3 interactables"]
+position = Vector2(505, 257)
+script = ExtResource("21_vcilk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level3 interactables/cart"]
+z_index = 5
+position = Vector2(-0.5, -1)
+shape = SubResource("RectangleShape2D_fy5l3")
+
+[node name="tree" type="Area2D" parent="level3 interactables"]
+position = Vector2(670, 268)
+script = ExtResource("21_vcilk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level3 interactables/tree"]
+z_index = 5
+position = Vector2(-20, 2.5)
+shape = SubResource("RectangleShape2D_t41qn")
+
+[node name="fountain" type="Area2D" parent="level3 interactables"]
+position = Vector2(593, 204)
+script = ExtResource("21_vcilk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level3 interactables/fountain"]
+z_index = 5
+position = Vector2(-1, 0.5)
+shape = SubResource("RectangleShape2D_uno1p")
+
+[node name="structure" type="Area2D" parent="level3 interactables"]
+position = Vector2(525, 159)
+script = ExtResource("21_vcilk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level3 interactables/structure"]
+z_index = 5
+position = Vector2(1, 2.5)
+shape = SubResource("RectangleShape2D_766me")
+
+[node name="walk" type="Area2D" parent="level3 interactables"]
+position = Vector2(656, 166)
+script = ExtResource("21_vcilk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="level3 interactables/walk"]
+z_index = 5
+position = Vector2(-2, 5.5)
+shape = SubResource("RectangleShape2D_57rut")
 
 [connection signal="body_entered" from="level1" to="." method="_on_level_1_body_entered"]
 [connection signal="timeout" from="level1 interactables/Lv1 Timer" to="UI Control/Main UI" method="_on_lv_1_timer_timeout"]
