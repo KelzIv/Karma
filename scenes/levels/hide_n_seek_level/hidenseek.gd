@@ -1,7 +1,5 @@
 extends Node2D
 
-signal start_level
-
 var stop_following = false
 
 @export var player : CharacterBody2D
@@ -20,9 +18,9 @@ func _on_level_1_body_entered(body):
 			follower.following = false
 			entered_1_already = true
 			stop_following = true
+			Dialogic.start("start_level")
 			anim.play("fade_black")
 			hide.play("hide_first")
-			emit_signal("start_level")
 
 func freeze_player():
 	player.set_process(false)
@@ -40,8 +38,10 @@ func _on_level_2_body_entered(body):
 			follower.following = false
 			entered_2_already = true
 			stop_following = true
+			Dialogic.start("start_level")
 			anim.play("fade_black")
-			emit_signal("start")
+			hide.play("hide_two")
+			
 
 
 func _on_level_3_body_entered(body):
@@ -50,5 +50,6 @@ func _on_level_3_body_entered(body):
 			follower.following = false
 			entered_3_already = true
 			stop_following = true
+			Dialogic.start("start_level")
 			anim.play("fade_black")
-			emit_signal("start")
+			hide.play("hide_three")

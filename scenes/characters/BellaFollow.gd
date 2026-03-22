@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@export var speed = 55
+@export var speed = 60
 @export var iso: CharacterBody2D
 @onready var agent = $NavigationAgent2D
 @onready var bella_collision = $CollisionShape2D
@@ -56,3 +56,4 @@ func update_animation():
 func _on_dialogic_signal(argument):
 	if argument == "done":
 		following = true
+		bella_collision.disabled = true

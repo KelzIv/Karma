@@ -14,6 +14,5 @@ func _process(delta):
 func _on_dialogic_signal(argument):
 	if argument == "done":
 		collider.disabled = true
-
-func _start_level():
-	collider.disabled = false
+	if argument == "start_level":
+		collider.disabled = false
