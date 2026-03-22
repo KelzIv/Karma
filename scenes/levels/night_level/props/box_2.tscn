@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://dghqyjy3j3q2g"]
+
+[ext_resource type="Texture2D" uid="uid://gt2g3lav5afw" path="res://assets/sprites/ME_Singles_Garage_Sales_16x16_Box_2.png" id="1_lpn4f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eul85"]
+size = Vector2(14, 18)
+
+[node name="Box1" type="RigidBody2D"]
+mass = 2.0
+gravity_scale = 0.0
+lock_rotation = true
+linear_damp = 8.117
+
+[node name="BoxSprite" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("1_lpn4f")
+region_enabled = true
+region_rect = Rect2(8.56769, 14.215, 15.4323, 17.785)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_eul85")
+debug_color = Color(0, 0.6, 0.701961, 0.419608)

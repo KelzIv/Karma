@@ -18,8 +18,8 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_4abai"]
-radius = 5.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yupeq"]
+size = Vector2(12, 8)
 
 [node name="Iso" type="CharacterBody2D"]
 y_sort_enabled = true
@@ -34,4 +34,4 @@ offset = Vector2(0, -4.705)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, 2)
-shape = SubResource("CircleShape2D_4abai")
+shape = SubResource("RectangleShape2D_yupeq")

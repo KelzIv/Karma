@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dygxju230evrg"
+
+[deps]
+
+files=["res://assets/spritesheets/trooper/credits/credits.notes.translation", "res://assets/spritesheets/trooper/credits/credits.authors.translation", "res://assets/spritesheets/trooper/credits/credits.licenses.translation", "res://assets/spritesheets/trooper/credits/credits.urls.translation"]
+
+source_file="res://assets/spritesheets/trooper/credits/credits.csv"
+dest_files=["res://assets/spritesheets/trooper/credits/credits.notes.translation", "res://assets/spritesheets/trooper/credits/credits.authors.translation", "res://assets/spritesheets/trooper/credits/credits.licenses.translation", "res://assets/spritesheets/trooper/credits/credits.urls.translation"]
+
+[params]
+
+compress=true
+delimiter=0
