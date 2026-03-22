@@ -32,6 +32,9 @@ directories/dch_directory={
 "dialogue/Iso": "res://dialogue/Iso.dch"
 }
 directories/dtl_directory={
+"fail_one": "res://timelines/fail_one.dtl",
+"fail_three": "res://timelines/fail_three.dtl",
+"fail_two": "res://timelines/fail_two.dtl",
 "hns_one": "res://timelines/hns_one.dtl",
 "hns_three": "res://timelines/hns_three.dtl",
 "hns_two": "res://timelines/hns_two.dtl",

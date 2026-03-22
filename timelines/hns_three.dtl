@@ -1,8 +1,11 @@
 if {active} == true:
 	if {times_caught} < 2:
-		Iso: *She really has  much better, should I find her?*
+		Iso: *She really has gotten  much better, should I find her?*
+		jump options
 	else:
 		Iso: *Wow, she actually sucks at this. Should I break her spirit and find her again?
+		jump options
+	label options
 	- YES
 		set {times_caught} += 1
 		if {times_caught} == 3:
@@ -31,3 +34,4 @@ I WIN!
 	Iso: Let's go up here! I know a good spot.
 	set {active} = false
 	[signal arg="done"]
+Iso: <Empty Text Event>

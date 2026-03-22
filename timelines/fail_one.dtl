@@ -1,0 +1,2 @@
+set {active} = false
+[signal arg="done"]
