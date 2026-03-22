@@ -32,13 +32,25 @@ directories/dch_directory={
 "dialogue/Iso": "res://dialogue/Iso.dch"
 }
 directories/dtl_directory={
+"fail_one": "res://timelines/fail_one.dtl",
+"fail_three": "res://timelines/fail_three.dtl",
+"fail_two": "res://timelines/fail_two.dtl",
+"hns_one": "res://timelines/hns_one.dtl",
+"hns_three": "res://timelines/hns_three.dtl",
+"hns_two": "res://timelines/hns_two.dtl",
 "nothere": "res://timelines/nothere.dtl",
+"start_level": "res://timelines/start_level.dtl",
 "stay": "res://timelines/stay.dtl",
-"test timeline": "res://dialogue/test timeline.dtl"
+"test timeline": "res://dialogue/test timeline.dtl",
+"timelines/hns_one": "res://timelines/hns_one.dtl"
 }
 layout/style_list=["res://addons/dialogue style.tres"]
 layout/default_style="res://addons/dialogue style.tres"
-variables={}
+glossary/default_case_sensitive=true
+variables={
+"active": true,
+"times_caught": 0
+}
 extensions_folder="res://addons/dialogic_additions"
 text/letter_speed=0.01
 text/initial_text_reveal_skippable=true
@@ -46,6 +58,7 @@ text/text_reveal_skip_delay=0.1
 text/advance_delay=0.1
 text/autoadvance_per_character_delay=0.1
 text/autoadvance_ignored_characters_enabled=true
+audio/max_channels=4.0
 animations/join_default_length=0.5
 animations/join_default_wait=true
 animations/leave_default_length=0.5
@@ -55,11 +68,9 @@ choices/autofocus_first=true
 choices/delay=0.2
 choices/reveal_delay=0
 choices/reveal_by_input=false
-audio/max_channels=4.0
 save/autosave_delay=60.0
 save/encryption_on_exports_only=true
 text/autopauses={}
-glossary/default_case_sensitive=true
 
 [display]
 

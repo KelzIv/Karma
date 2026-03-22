@@ -67,3 +67,4 @@ func karma_debug():
 
 	print("Karma: " + str(_karma))
 	print("State: " + str(_karma_state) + " " + _karma_state_string)
+	

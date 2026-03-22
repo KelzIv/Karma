@@ -1,0 +1,19 @@
+if {active} == true:
+	Iso: *She got a little better, I guess. Should I tell her I found her?*
+	- YES
+		set {times_caught} += 1
+		do PlayerKarma.subtract(1)
+		Bella: No fair! You cheated!
+		Bella: I wanna try again  >\:(\
+There is no way you'll find me this time! This will be my best spot!
+		Iso: *Oops. It seems like she really wanted to win that round.*
+	- NO
+		do PlayerKarma.add(1)
+		Bella: HAHAHAHA!\
+Are you even trying?
+		Iso: ...
+		Bella: Well, you better start! My next spot will be the best!
+		if {times_caught} == 0:
+			Bella: I bet you won't break my streak! Uhuhu~
+	set {active} = false
+	[signal arg="done"]
