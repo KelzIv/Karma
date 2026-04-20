@@ -26,3 +26,7 @@ git clone https://code.cs.umanitoba.ca/comp2060-w26/karma.git
 ## Coding Standards
 
 [Follow the official Godot GDScript style guide.](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html#naming-conventions)
+
+
+##Video Demo
+http://youtube.com/watch?v=sq86dQz6SjI
